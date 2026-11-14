@@ -1,0 +1,399 @@
+{
+  "@@locale": "es",
+  "appTitle": "Chambita",
+  "language": "Idioma",
+  "retry": "Reintentar",
+  "wait": "Un momento…",
+  "close": "Cerrar",
+  "save": "Guardar",
+  "add": "Agregar",
+  "remove": "Quitar",
+  "done": "Listo",
+  "optional": "(opcional)",
+  "errorNetwork": "No pudimos conectarnos con Chambita. Revisa tu conexión e inténtalo de nuevo.",
+  "errorUnexpected": "Ocurrió un error inesperado. Inténtalo de nuevo.",
+  "welcomeTagline": "Tu primera experiencia profesional, verificable.",
+  "welcomeBenefitProjects": "Proyectos reales de emprendedores de Lima",
+  "welcomeBenefitPayment": "Pago protegido hasta que el cliente apruebe tu entrega",
+  "welcomeBenefitCertificates": "Certificados de experiencia verificables en blockchain",
+  "createAccount": "Crear cuenta",
+  "haveAccount": "Ya tengo cuenta",
+  "signUpStep": "Paso {step} de 3",
+  "@signUpStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "signUpIntro": "Regístrate como estudiante para postular a proyectos.",
+  "fullName": "Nombre completo",
+  "institutionalEmail": "Correo institucional",
+  "institutionalEmailHint": "Usa el correo de tu universidad para obtener la insignia de estudiante verificado.",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "passwordLength": "Mínimo 8 caracteres.",
+  "acceptTerms": "Acepto los",
+  "termsLink": "términos y condiciones",
+  "continueAction": "Continuar",
+  "businessHint": "¿Tienes un negocio? Publica proyectos desde la aplicación web de Chambita.",
+  "validationRequired": "Este dato es obligatorio.",
+  "validationEmail": "Ingresa un correo válido.",
+  "validationTerms": "Debes aceptar los términos y condiciones.",
+  "validationCycle": "Entre 1 y 14.",
+  "validationSkills": "Agrega al menos una habilidad.",
+  "validationCategories": "Elige al menos una categoría.",
+  "validationLink": "Ingresa un enlace completo que empiece con https://",
+  "validationPrice": "Ingresa un precio entre S/ 1 y S/ 99,999.",
+  "validationDays": "Entre 1 y 180 días.",
+  "validationBudgetRange": "El mínimo no puede ser mayor que el máximo.",
+  "verifyEmailTitle": "Verifica tu correo",
+  "checkInbox": "Revisa tu bandeja",
+  "codeSentTo": "Enviamos un código de 6 dígitos a ",
+  "verificationCode": "Código de verificación",
+  "codeExpires": "El código vence en 15 minutos.",
+  "codeIncomplete": "Ingresa los 6 dígitos del código.",
+  "verify": "Verificar",
+  "resendCode": "Reenviar código",
+  "codeResent": "Te enviamos un código nuevo.",
+  "signIn": "Iniciar sesión",
+  "welcomeBack": "Hola de nuevo",
+  "signOut": "Cerrar sesión",
+  "invalidCredentials": "El correo o la contraseña no son correctos.",
+  "clientsUseWeb": "Tu cuenta es de cliente. Publica y gestiona tus proyectos desde la aplicación web de Chambita.",
+  "completeProfileTitle": "Completa tu perfil",
+  "editProfile": "Editar perfil",
+  "verifiedStudent": "Estudiante verificado",
+  "career": "Carrera",
+  "cycle": "Ciclo",
+  "skills": "Habilidades",
+  "skillHint": "Por ejemplo: Illustrator",
+  "serviceCategories": "Categorías de servicio",
+  "serviceCategoriesHint": "Elige al menos una para recibir avisos de proyectos afines.",
+  "bioOptional": "Sobre ti (opcional)",
+  "portfolio": "Portafolio",
+  "addWork": "Agregar un trabajo",
+  "portfolioCount": "{count, plural, =1{1 trabajo en tu portafolio} other{{count} trabajos en tu portafolio}}",
+  "@portfolioCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "saveAndSeeProjects": "Guardar y ver proyectos",
+  "noPortfolio": "Aún no agregas trabajos.",
+  "workTitle": "Título del trabajo",
+  "workDescription": "Descripción (opcional)",
+  "workLink": "Enlace (Behance, Drive, GitHub…)",
+  "removeWork": "Quitar {title}",
+  "@removeWork": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGraphicDesign": "Diseño gráfico",
+  "categorySoftware": "Desarrollo de software",
+  "categoryMarketing": "Marketing digital",
+  "categoryCopywriting": "Redacción",
+  "tabProjects": "Proyectos",
+  "tabMyWork": "Mis trabajos",
+  "tabProfile": "Perfil",
+  "searchProjects": "Buscar proyectos",
+  "category": "Categoría",
+  "allCategories": "Todas las categorías",
+  "budget": "Presupuesto",
+  "budgetRange": "Rango de presupuesto",
+  "minimum": "Mínimo",
+  "maximum": "Máximo",
+  "applyFilters": "Aplicar",
+  "clearFilters": "Quitar filtros",
+  "sortRecent": "Más recientes",
+  "sortBudget": "Mayor presupuesto",
+  "openProjects": "{count, plural, =1{1 proyecto abierto} other{{count} proyectos abiertos}}",
+  "@openProjects": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noProjects": "No hay proyectos con estos filtros",
+  "widenFilters": "Prueba ampliar el rango de presupuesto o elegir otra categoría.",
+  "noProjectsYet": "Pronto habrá nuevos proyectos. Te avisaremos.",
+  "newBadge": "Nuevo",
+  "daysCount": "{count, plural, =1{1 día} other{{count} días}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "proposalsCount": "{count, plural, =0{sin propuestas} =1{1 propuesta} other{{count} propuestas}}",
+  "@proposalsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "project": "Proyecto",
+  "deadline": "Plazo",
+  "proposals": "Propuestas",
+  "description": "Descripción",
+  "deliverables": "Entregables",
+  "requiredSkills": "Habilidades requeridas",
+  "protectedPaymentNotice": "Pago protegido. {client} paga al aceptar tu propuesta; el dinero queda retenido y se libera cuando aprueba tu entrega.",
+  "@protectedPaymentNotice": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "apply": "Postular",
+  "projectClosed": "Este proyecto ya no recibe propuestas",
+  "alreadyApplied": "Ya enviaste una propuesta",
+  "sendProposal": "Enviar propuesta",
+  "yourPrice": "Tu precio (S/)",
+  "yourPriceShort": "Tu precio",
+  "deadlineDays": "Plazo (días)",
+  "messageFor": "Mensaje para {client}",
+  "@messageFor": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "proposalPayoutNotice": "Se envían tu perfil y tu portafolio. Recibirás {amount}: la comisión la paga el cliente.",
+  "@proposalPayoutNotice": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "proposalSentTitle": "¡Listo! Tu propuesta fue enviada.",
+  "proposalSentText": "{client} recibirá un aviso. Te avisaremos cuando responda.",
+  "@proposalSentText": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "status": "Estado",
+  "proposalNotChosenNotice": "Si {client} elige otra propuesta, te avisaremos para que sigas postulando.",
+  "@proposalNotChosenNotice": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "seeInMyWork": "Ver en Mis trabajos",
+  "keepExploring": "Seguir explorando proyectos",
+  "inProgressCount": "En curso ({count})",
+  "@inProgressCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "proposalsTabCount": "Propuestas ({count})",
+  "@proposalsTabCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "finishedCount": "Terminados ({count})",
+  "@finishedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noActiveWork": "Aún no tienes trabajos en curso. Postula a un proyecto para empezar.",
+  "noProposals": "No tienes propuestas en espera.",
+  "noFinishedWork": "Aún no terminas trabajos.",
+  "waitingClientPayment": "Esperando el pago protegido del cliente",
+  "paymentHeldAmount": "Pago protegido: {amount} retenido",
+  "@paymentHeldAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingClientReview": "Entregado: el cliente está revisando",
+  "paymentReleasedAmount": "Pago liberado: {amount}",
+  "@paymentReleasedAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "engagementCancelled": "La contratación fue cancelada antes del pago.",
+  "deliverInDays": "{count, plural, =0{Entrega hoy} =1{Entrega en 1 día} other{Entrega en {count} días}}",
+  "@deliverInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deadlinePassed": "El plazo de entrega venció",
+  "engagement": "Contratación",
+  "clientName": "Cliente: {client}",
+  "@clientName": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "engagementProgress": "Estado de la contratación",
+  "stepPaid": "Pagada",
+  "stepInProgress": "En curso",
+  "stepInReview": "En revisión",
+  "stepCompleted": "Completada",
+  "waitingPaymentNotice": "{client} aceptó tu propuesta. Empieza a trabajar cuando confirme el pago protegido.",
+  "@waitingPaymentNotice": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "inReviewNotice": "Entregaste el trabajo. {client} tiene 7 días para revisarlo; si no responde, se aprueba solo.",
+  "@inReviewNotice": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "completedNotice": "Contratación completada. Cuando el cliente te califique, recibirás tu certificado en Perfil.",
+  "amountHeld": "{amount} retenido",
+  "@amountHeld": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "amountReleased": "{amount} liberado",
+  "@amountReleased": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "heldHint": "Se libera cuando {client} apruebe tu entrega.",
+  "@heldHint": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "releasedHint": "El pago se liberó a tu favor.",
+  "deliveries": "Entregas",
+  "noDeliveries": "Aún no envías tu entrega.",
+  "delivery": "Entrega",
+  "approved": "Aprobada",
+  "deliverWork": "Entregar trabajo",
+  "deliveryIntro": "Adjunta el trabajo final. {client} tendrá 7 días para revisarlo; si no responde, la entrega se aprueba sola.",
+  "@deliveryIntro": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "files": "Archivos",
+  "removeFile": "Quitar archivo",
+  "uploadFile": "Subir archivo",
+  "uploading": "Subiendo…",
+  "pasteLink": "Pegar enlace",
+  "deliveryLink": "Enlace de la entrega",
+  "commentFor": "Comentario para {client}",
+  "@commentFor": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "releaseOnApproval": "Al aprobar la entrega se liberan tus {amount}.",
+  "@releaseOnApproval": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sendDelivery": "Enviar entrega",
+  "deliveryEmpty": "Adjunta un archivo o pega un enlace para entregar.",
+  "deliverySent": "Entrega enviada. Avisamos a {client}.",
+  "@deliverySent": {
+    "placeholders": {
+      "client": {
+        "type": "String"
+      }
+    }
+  },
+  "myCertificates": "Mis certificados",
+  "noCertificatesYet": "Aún no tienes certificados. Los recibes al completar proyectos calificados.",
+  "certificateStatusHint": "Un certificado pasa de «En proceso» a «Emitido» cuando queda registrado en blockchain. Tócalo para abrir su página de verificación.",
+  "newOnChambita": "Nuevo en Chambita",
+  "ratingSummary": "{count, plural, =1{{rating} · 1 proyecto} other{{rating} · {count} proyectos}}",
+  "@ratingSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "cycleLabel": "{cycle}.º ciclo",
+  "@cycleLabel": {
+    "placeholders": {
+      "cycle": {
+        "type": "int"
+      }
+    }
+  },
+  "scoreOutOfFive": "{score} de 5",
+  "@scoreOutOfFive": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "statusWaiting": "En espera",
+  "statusAccepted": "Aceptada",
+  "statusNotChosen": "No elegida",
+  "statusPendingPayment": "Pendiente de pago",
+  "statusActive": "Activa",
+  "statusInReview": "En revisión",
+  "statusCompleted": "Completada",
+  "statusCancelled": "Cancelada",
+  "statusIssued": "Emitido",
+  "statusFailed": "Con error",
+  "statusRevoked": "Revocado",
+  "statusInProcess": "En proceso"
+}
