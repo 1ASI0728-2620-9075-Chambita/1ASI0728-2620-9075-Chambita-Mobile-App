@@ -1,3 +1,4 @@
+import '../../assistance/presentation/feedback_sheet.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/formatters.dart';
@@ -188,7 +189,10 @@ class _ProposalTile extends StatelessWidget {
         title: Text(proposal.projectTitle, style: const TextStyle(fontWeight: FontWeight.w700)),
         subtitle: Text('${formatMoney(proposal.price, context.languageCode)} · ${l10n.daysCount(proposal.deliveryDays)}'),
         trailing: statusPill(l10n, proposal.status),
-        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProjectDetailScreen(projectId: proposal.projectId))),
+        // DECLINED or CLOSED: the coach explains how to improve (M13, US42).
+        onTap: () => proposal.status == 'PENDING'
+            ? Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProjectDetailScreen(projectId: proposal.projectId)))
+            : FeedbackSheet.show(context, proposal),
       ),
     );
   }

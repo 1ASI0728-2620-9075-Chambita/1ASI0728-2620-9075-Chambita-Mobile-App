@@ -395,5 +395,19 @@
   "statusIssued": "Emitido",
   "statusFailed": "Con error",
   "statusRevoked": "Revocado",
-  "statusInProcess": "En proceso"
+  "statusInProcess": "En proceso",
+  "aiSuggested": "Sugerido por IA",
+  "reviewWithAi": "Revisar con el coach de IA",
+  "reviewingWithAi": "Revisando tu propuesta…",
+  "coachTitle": "Coach de propuestas",
+  "priceBelowRange": "Tu precio está muy por debajo del presupuesto: valora tu trabajo.",
+  "priceWithinRange": "Tu precio está dentro del presupuesto del cliente.",
+  "priceAboveRange": "Tu precio supera el presupuesto: justifícalo o ajústalo.",
+  "coversDeliverables": "Tu mensaje cubre los entregables del proyecto.",
+  "missingDeliverables": "Tu mensaje no menciona todos los entregables del proyecto.",
+  "assistantUnavailable": "El asistente no está disponible en este momento. Puedes continuar sin él.",
+  "notChosenTitle": "Tu propuesta no fue elegida",
+  "coachFeedbackTitle": "Recomendaciones para tu próxima postulación",
+  "feedbackNotReady": "Aún no hay recomendaciones para esta propuesta. Vuelve a revisar en unos minutos.",
+  "viewProject": "Ver proyecto"
 }
