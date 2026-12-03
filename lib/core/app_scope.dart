@@ -1,3 +1,4 @@
+import '../assistance/data/assistant_service.dart';
 import 'package:flutter/widgets.dart';
 
 import '../certification/data/certificates_service.dart';
@@ -15,7 +16,8 @@ class AppServices {
         profiles = ProfilesService(api),
         projects = ProjectsService(api),
         engagements = EngagementsService(api),
-        certificates = CertificatesService(api);
+        certificates = CertificatesService(api),
+        assistant = AssistantService(api);
 
   final ApiClient api;
   final SessionController session;
@@ -25,6 +27,7 @@ class AppServices {
   final ProjectsService projects;
   final EngagementsService engagements;
   final CertificatesService certificates;
+  final AssistantService assistant;
 }
 
 class AppScope extends InheritedWidget {
