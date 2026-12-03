@@ -1195,6 +1195,90 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'En proceso'**
   String get statusInProcess;
+
+  /// No description provided for @aiSuggested.
+  ///
+  /// In es, this message translates to:
+  /// **'Sugerido por IA'**
+  String get aiSuggested;
+
+  /// No description provided for @reviewWithAi.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisar con el coach de IA'**
+  String get reviewWithAi;
+
+  /// No description provided for @reviewingWithAi.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisando tu propuesta…'**
+  String get reviewingWithAi;
+
+  /// No description provided for @coachTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Coach de propuestas'**
+  String get coachTitle;
+
+  /// No description provided for @priceBelowRange.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu precio está muy por debajo del presupuesto: valora tu trabajo.'**
+  String get priceBelowRange;
+
+  /// No description provided for @priceWithinRange.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu precio está dentro del presupuesto del cliente.'**
+  String get priceWithinRange;
+
+  /// No description provided for @priceAboveRange.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu precio supera el presupuesto: justifícalo o ajústalo.'**
+  String get priceAboveRange;
+
+  /// No description provided for @coversDeliverables.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu mensaje cubre los entregables del proyecto.'**
+  String get coversDeliverables;
+
+  /// No description provided for @missingDeliverables.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu mensaje no menciona todos los entregables del proyecto.'**
+  String get missingDeliverables;
+
+  /// No description provided for @assistantUnavailable.
+  ///
+  /// In es, this message translates to:
+  /// **'El asistente no está disponible en este momento. Puedes continuar sin él.'**
+  String get assistantUnavailable;
+
+  /// No description provided for @notChosenTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu propuesta no fue elegida'**
+  String get notChosenTitle;
+
+  /// No description provided for @coachFeedbackTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Recomendaciones para tu próxima postulación'**
+  String get coachFeedbackTitle;
+
+  /// No description provided for @feedbackNotReady.
+  ///
+  /// In es, this message translates to:
+  /// **'Aún no hay recomendaciones para esta propuesta. Vuelve a revisar en unos minutos.'**
+  String get feedbackNotReady;
+
+  /// No description provided for @viewProject.
+  ///
+  /// In es, this message translates to:
+  /// **'Ver proyecto'**
+  String get viewProject;
 }
 
 class _AppLocalizationsDelegate

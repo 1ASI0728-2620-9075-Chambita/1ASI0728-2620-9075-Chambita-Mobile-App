@@ -672,4 +672,53 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get statusInProcess => 'In process';
+
+  @override
+  String get aiSuggested => 'Suggested by AI';
+
+  @override
+  String get reviewWithAi => 'Review with the AI coach';
+
+  @override
+  String get reviewingWithAi => 'Reviewing your proposal…';
+
+  @override
+  String get coachTitle => 'Proposal coach';
+
+  @override
+  String get priceBelowRange =>
+      'Your price is far below the budget: value your work.';
+
+  @override
+  String get priceWithinRange =>
+      'Your price is within the budget of the client.';
+
+  @override
+  String get priceAboveRange =>
+      'Your price is above the budget: justify it or adjust it.';
+
+  @override
+  String get coversDeliverables =>
+      'Your message covers the deliverables of the project.';
+
+  @override
+  String get missingDeliverables =>
+      'Your message does not mention all the deliverables of the project.';
+
+  @override
+  String get assistantUnavailable =>
+      'The assistant is not available right now. You can continue without it.';
+
+  @override
+  String get notChosenTitle => 'Your proposal was not chosen';
+
+  @override
+  String get coachFeedbackTitle => 'Recommendations for your next proposal';
+
+  @override
+  String get feedbackNotReady =>
+      'There are no recommendations for this proposal yet. Check again in a few minutes.';
+
+  @override
+  String get viewProject => 'View project';
 }
