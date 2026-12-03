@@ -182,5 +182,19 @@
   "statusIssued": "Issued",
   "statusFailed": "Failed",
   "statusRevoked": "Revoked",
-  "statusInProcess": "In process"
+  "statusInProcess": "In process",
+  "aiSuggested": "Suggested by AI",
+  "reviewWithAi": "Review with the AI coach",
+  "reviewingWithAi": "Reviewing your proposal…",
+  "coachTitle": "Proposal coach",
+  "priceBelowRange": "Your price is far below the budget: value your work.",
+  "priceWithinRange": "Your price is within the budget of the client.",
+  "priceAboveRange": "Your price is above the budget: justify it or adjust it.",
+  "coversDeliverables": "Your message covers the deliverables of the project.",
+  "missingDeliverables": "Your message does not mention all the deliverables of the project.",
+  "assistantUnavailable": "The assistant is not available right now. You can continue without it.",
+  "notChosenTitle": "Your proposal was not chosen",
+  "coachFeedbackTitle": "Recommendations for your next proposal",
+  "feedbackNotReady": "There are no recommendations for this proposal yet. Check again in a few minutes.",
+  "viewProject": "View project"
 }
